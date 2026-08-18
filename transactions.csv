@@ -1,0 +1,101 @@
+ID,Date,Category,Description,Amount,Type
+1,2026-01-03,Food,Groceries and meals,4637,Expense
+2,2026-01-05,Transport,Fuel and travel,3774,Expense
+3,2026-01-07,Shopping,Personal shopping,6411,Expense
+4,2026-01-09,Bills,Utility bill,5548,Expense
+5,2026-01-11,Salary,Monthly salary,86585,Income
+6,2026-01-13,Entertainment,Entertainment,3822,Expense
+7,2026-01-15,Education,Course or study expense,7959,Expense
+8,2026-01-17,Rent,Monthly rent,26096,Expense
+9,2026-01-19,Food,Groceries and meals,5733,Expense
+10,2026-01-21,Salary,Monthly salary,88170,Income
+11,2026-01-23,Freelance,Freelance project,21487,Income
+12,2026-01-25,Bills,Utility bill,6644,Expense
+13,2026-01-27,Healthcare,Medical expenses,5781,Expense
+14,2026-01-29,Entertainment,Entertainment,3118,Expense
+15,2026-01-31,Salary,Monthly salary,89755,Income
+16,2026-02-02,Rent,Monthly rent,25392,Expense
+17,2026-02-04,Food,Groceries and meals,5029,Expense
+18,2026-02-06,Transport,Fuel and travel,4166,Expense
+19,2026-02-08,Shopping,Personal shopping,6803,Expense
+20,2026-02-10,Salary,Monthly salary,86340,Income
+21,2026-02-12,Healthcare,Medical expenses,5077,Expense
+22,2026-02-14,Freelance,Freelance project,19974,Income
+23,2026-02-16,Business,Business income,27291,Income
+24,2026-02-18,Rent,Monthly rent,26488,Expense
+25,2026-02-20,Salary,Monthly salary,87925,Income
+26,2026-02-22,Transport,Fuel and travel,5262,Expense
+27,2026-02-24,Shopping,Personal shopping,6099,Expense
+28,2026-02-26,Bills,Utility bill,5236,Expense
+29,2026-02-28,Healthcare,Medical expenses,4373,Expense
+30,2026-03-02,Salary,Monthly salary,89510,Income
+31,2026-03-04,Education,Course or study expense,7647,Expense
+32,2026-03-06,Rent,Monthly rent,25784,Expense
+33,2026-03-08,Freelance,Freelance project,18461,Income
+34,2026-03-10,Transport,Fuel and travel,4558,Expense
+35,2026-03-12,Salary,Monthly salary,86095,Income
+36,2026-03-14,Bills,Utility bill,6332,Expense
+37,2026-03-16,Bonus,Performance bonus,13729,Income
+38,2026-03-18,Entertainment,Entertainment,4606,Expense
+39,2026-03-20,Education,Course or study expense,8743,Expense
+40,2026-03-22,Salary,Monthly salary,87680,Income
+41,2026-03-24,Food,Groceries and meals,4717,Expense
+42,2026-03-26,Transport,Fuel and travel,3854,Expense
+43,2026-03-28,Shopping,Personal shopping,6491,Expense
+44,2026-03-30,Freelance,Freelance project,21948,Income
+45,2026-04-01,Salary,Monthly salary,89265,Income
+46,2026-04-03,Business,Business income,29582,Income
+47,2026-04-05,Education,Course or study expense,8039,Expense
+48,2026-04-07,Rent,Monthly rent,26176,Expense
+49,2026-04-09,Food,Groceries and meals,5813,Expense
+50,2026-04-11,Salary,Monthly salary,85850,Income
+51,2026-04-13,Shopping,Personal shopping,7587,Expense
+52,2026-04-15,Bills,Utility bill,6724,Expense
+53,2026-04-17,Healthcare,Medical expenses,4061,Expense
+54,2026-04-19,Entertainment,Entertainment,3198,Expense
+55,2026-04-21,Salary,Monthly salary,87435,Income
+56,2026-04-23,Rent,Monthly rent,25472,Expense
+57,2026-04-25,Food,Groceries and meals,5109,Expense
+58,2026-04-27,Transport,Fuel and travel,4246,Expense
+59,2026-04-29,Shopping,Personal shopping,6883,Expense
+60,2026-05-01,Salary,Monthly salary,89020,Income
+61,2026-05-03,Healthcare,Medical expenses,5157,Expense
+62,2026-05-05,Entertainment,Entertainment,4294,Expense
+63,2026-05-07,Education,Course or study expense,8431,Expense
+64,2026-05-09,Rent,Monthly rent,26568,Expense
+65,2026-05-11,Salary,Monthly salary,85605,Income
+66,2026-05-13,Freelance,Freelance project,18922,Income
+67,2026-05-15,Shopping,Personal shopping,6179,Expense
+68,2026-05-17,Bills,Utility bill,5316,Expense
+69,2026-05-19,Business,Business income,26873,Income
+70,2026-05-21,Salary,Monthly salary,87190,Income
+71,2026-05-23,Education,Course or study expense,7727,Expense
+72,2026-05-25,Rent,Monthly rent,25864,Expense
+73,2026-05-27,Food,Groceries and meals,5501,Expense
+74,2026-05-29,Bonus,Performance bonus,15458,Income
+75,2026-05-31,Salary,Monthly salary,88775,Income
+76,2026-06-02,Bills,Utility bill,6412,Expense
+77,2026-06-04,Freelance,Freelance project,22409,Income
+78,2026-06-06,Entertainment,Entertainment,4686,Expense
+79,2026-06-08,Education,Course or study expense,7023,Expense
+80,2026-06-10,Salary,Monthly salary,85360,Income
+81,2026-06-12,Food,Groceries and meals,4797,Expense
+82,2026-06-14,Transport,Fuel and travel,3934,Expense
+83,2026-06-16,Shopping,Personal shopping,6571,Expense
+84,2026-06-18,Bills,Utility bill,5708,Expense
+85,2026-06-20,Salary,Monthly salary,86945,Income
+86,2026-06-22,Entertainment,Entertainment,3982,Expense
+87,2026-06-24,Education,Course or study expense,8119,Expense
+88,2026-06-26,Freelance,Freelance project,20896,Income
+89,2026-06-28,Food,Groceries and meals,5893,Expense
+90,2026-06-30,Salary,Monthly salary,88530,Income
+91,2026-07-02,Shopping,Personal shopping,7667,Expense
+92,2026-07-04,Business,Business income,29164,Income
+93,2026-07-06,Healthcare,Medical expenses,4141,Expense
+94,2026-07-08,Entertainment,Entertainment,3278,Expense
+95,2026-07-10,Salary,Monthly salary,85115,Income
+96,2026-07-12,Rent,Monthly rent,25552,Expense
+97,2026-07-14,Food,Groceries and meals,5189,Expense
+98,2026-07-16,Transport,Fuel and travel,4326,Expense
+99,2026-07-18,Freelance,Freelance project,19383,Income
+100,2026-07-20,Salary,Monthly salary,86700,Income
